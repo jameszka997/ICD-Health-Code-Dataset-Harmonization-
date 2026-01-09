@@ -16,6 +16,8 @@ Once the databases were compiled, and the corresponding entries were found for e
 
 The project relied primarily on Microsoft Excel functions and workflows, as well as publicly available databases by the Swedish Health Ministry and WHO.
 
+Tools utilized included pivot tables, XLOOKUP(), inserting appropriate macros and hyperlinks to ICD excel datasets within the database to ensure data traceability and double-checking in case it is necessary.
+
 
 ## Results
 This cross-referenced database found that some codes had markedly different coding formats utilized to designate the same diseases, or same designation may not have included further subcategorization that would have given more accurate information about the stage or details of diagnosis.
